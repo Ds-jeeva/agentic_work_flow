@@ -1,0 +1,15 @@
+{
+  "folders": [
+    {
+      "name": "Scrape App (3.12)",
+      "path": "J:\\Agentic_scrapingPlatform\\app"
+    },
+    {
+      "name": "Meet Agent (3.15)",
+      "path": "J:\\Agentic_scrapingPlatform\\meet_agent"
+    }
+  ],
+  "settings": {
+    "python.terminal.activateEnvironment": true
+  }
+}

@@ -1,0 +1,14 @@
+winget install -e --id Ollama.Ollama
+export PATH="$PATH:$LOCALAPPDATA/Programs/Ollama"
+
+from langfuse import Langfuse
+pip install langfuse
+langfuse = Langfuse(
+  secret_key="sk-lf-6f8c0fa5-3391-4fe4-925f-52be8de20e10",
+  public_key="pk-lf-92f68510-628d-426d-b3b2-180d382993c4",
+  host="http://localhost:3000"
+)
+docker compose down -v
+docker compose up -d
+
+docker exec -it fbbe17c63c6f225be8e794bd7ab2a855c0165e8d2a10fbe13e7ed2432f2d602f  psql -U scraper -d scraping_platform
